@@ -108,6 +108,17 @@ export default function Footer({ onOpenAvailability }) {
             <p className="footer__regions-note">
               Available across {STUDIO.regions.join(' · ')}
             </p>
+            <div style={{ marginTop: '0.85rem', borderRadius: 'var(--radius-sm)', overflow: 'hidden', border: '1px solid var(--border-subtle)' }}>
+              <iframe
+                title="Kavin & Co. Studio Location"
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(STUDIO.address)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
+                width="100%"
+                height="130"
+                style={{ border: 0, display: 'block', filter: 'grayscale(25%) invert(90%) contrast(92%)' }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
           </div>
         </div>
 

@@ -108,6 +108,41 @@ export default function Contact({ onOpenAvailability }) {
             </div>
           </div>
         </div>
+
+        <div className="container" style={{ marginTop: '3rem' }}>
+          <div
+            style={{
+              backgroundColor: 'var(--bg-secondary)',
+              border: '1px solid var(--border-subtle)',
+              borderRadius: 'var(--radius-lg)',
+              overflow: 'hidden',
+            }}
+          >
+            <div style={{ padding: '1.25rem 1.75rem', borderBottom: '1px solid var(--border-subtle)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem' }}>
+              <div>
+                <span className="eyebrow" style={{ marginBottom: '0.25rem' }}>Studio Map</span>
+                <div style={{ fontSize: '0.95rem', color: 'var(--text-primary)' }}>{STUDIO.address}</div>
+              </div>
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(STUDIO.address)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline btn-sm"
+              >
+                Open in Google Maps ↗
+              </a>
+            </div>
+            <iframe
+              title="Kavin & Co. Chennai Studio Map"
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(STUDIO.address)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
+              width="100%"
+              height="360"
+              style={{ border: 0, display: 'block', filter: 'grayscale(20%) invert(90%) contrast(92%)' }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
       </section>
     </>
   );
