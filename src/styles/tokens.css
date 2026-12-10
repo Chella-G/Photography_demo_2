@@ -1,0 +1,38 @@
+:root {
+  /* Core Palette - Dark Avant-Garde Editorial */
+  --bg-primary: #070709;
+  --bg-secondary: #111216;
+  --bg-elevated: #18191f;
+  --bg-glass: rgba(7, 7, 9, 0.88);
+
+  /* Text */
+  --text-primary: #f4efe6;
+  --text-secondary: #b8b2a8;
+  --text-muted: #7b756d;
+
+  /* Accents */
+  --accent-gold: #e6b979;
+  --accent-gold-light: #f0ca91;
+  --accent-gold-dim: rgba(230, 185, 121, 0.12);
+  --border-subtle: rgba(244, 239, 230, 0.1);
+  --border-gold: rgba(230, 185, 121, 0.35);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --nav-height: 72px;
+  --section-pad: clamp(4rem, 7vw, 6.5rem);
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-card: 0 18px 42px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 10px 30px rgba(230, 185, 121, 0.14);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

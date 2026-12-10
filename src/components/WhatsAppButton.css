@@ -1,0 +1,33 @@
+.whatsapp-fab {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 150;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.78rem 1.15rem;
+  border-radius: 999px;
+  background-color: #25d366;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.32);
+  transition: transform 0.25s var(--ease-editorial), box-shadow 0.25s ease;
+}
+
+.whatsapp-fab:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.42);
+}
+
+@media (max-width: 600px) {
+  .whatsapp-fab__label {
+    display: none;
+  }
+
+  .whatsapp-fab {
+    padding: 0.85rem;
+    border-radius: 50%;
+  }
+}
